@@ -1,5 +1,5 @@
 SAM Boot Assistance (SAM-BA)
-=====================================
+----------------------------
 
 The SAM Boot Assistance (SAM-BA) in-system programmer is Microchip’s software for programming Microchip ARM
 Thumb-based MPUs. It is run on the Linux OS platform on the user’s PC to re-program the MPU on the SAMA5D3
