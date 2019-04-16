@@ -8,4 +8,4 @@
   * [[Configuring the Kernel Options]]
   * [[Loading Touch Driver as a Module]]
   * [[Building the Kernel]]
-* [[FAQ]
+  * [[Modifying the U-boot-env.txt File]]
