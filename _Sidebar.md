@@ -17,3 +17,5 @@
      * [[Triggering Config Download with Sysfs]]
      * [[Auto Download of Config on Driver Probe]]
    * [[Firmware Upgrade]]
+* [[Debugging the Driver]]
+
