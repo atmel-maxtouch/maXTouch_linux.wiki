@@ -32,3 +32,5 @@ configure the terminal emulator (as in text below).
     [167306. 768915] ftdi_sio 1-5:1. 0: FTDI USB Serial Device converter detected
     [167306. 768946] usb 1-5: Detected FT232RL
     [167306. 769108] usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB0
+
+Baud rate settings: 115200, 8bits, parity none, 1 stop bit, no flow control
