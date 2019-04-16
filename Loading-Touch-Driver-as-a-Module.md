@@ -9,6 +9,10 @@ Before the kernel is built, the defconfig file should be modified to create a dr
 
     CONFIG_TOUCHSCREEN_ATMEL_MXT=m
 
+After the driver module is built, the user can install the module using the following command:
+
+    insmod /sys/lib/modules/atmel_mxt_ts.ko
+
 The following commands can be used to ensure the correct permissions are set up for the driver module once it is
 installed:
 
@@ -16,13 +20,11 @@ installed:
     chmod 0777 /sys/bus/i2c/drivers/atmel_mxt_ts/1-004b/mem_access
     write /proc/sys/kernel/dmesg_restrict 0
 
-The chmod and dmesg_restrict lines are used for debug access to the chip during integration and debugging.
+The chmod and dmesg_restrict lines are used to allow debug access to the chip during integration and debugging.
 
 Permissions should be restored for production unless debug access is required at all times.
 
-After the driver module is built, the user can install the module using the following command:
 
-    insmod /sys/lib/modules/atmel_mxt_ts.ko
 
 
 
