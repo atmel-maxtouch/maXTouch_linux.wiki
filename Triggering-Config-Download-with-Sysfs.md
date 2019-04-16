@@ -3,7 +3,7 @@ Configuration Download using Sysfs Attributes
 
 The following command downloads the configuration to the device and backs it up to the NVM. 
 
-Note that the configuration file is named _maxtouch.cfg_.
+Note that the configuration file is named **maxtouch.cfg**.
 
     echo maxtouch.cfg > /sys/bus/i2c/drivers/atmel_mxt_ts/1-004a/update_cfg
 
