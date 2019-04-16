@@ -1,6 +1,6 @@
 * [[Home]]
   * [[SAMA5D3 Xplained Board]]
-  * [[Programming Tool]]
+  * [[SAM Boot Assistance]]
 * [[Driver Integration]]
   * [[Config Update]]
   * [[Debug Interface]]
