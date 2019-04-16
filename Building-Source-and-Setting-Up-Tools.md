@@ -1,6 +1,3 @@
-Building the Source and Setting Up the Tools
---------------------------------------------
-
 The SAMA5D3 Xplained board was used to test the Linux driver. 
 
 To enable the driver to work on the SAMA5D3 Xplained
