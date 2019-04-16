@@ -7,5 +7,5 @@
   * [[Device Tree Files]]
   * [[Configuring the Kernel Options]]
   * [[Loading Touch Driver as a Module]]
-* [[USB]]
+  * [[Building the Kernel]]
 * [[FAQ]
