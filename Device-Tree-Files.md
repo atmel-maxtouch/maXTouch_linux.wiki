@@ -1,5 +1,4 @@
-Device Tree Files
------------------
+-------
 
 The device tree source and associated include files describe the hardware platform being used and have been modified to provide support for the touch device. 
 
