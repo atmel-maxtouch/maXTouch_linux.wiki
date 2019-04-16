@@ -1,6 +1,3 @@
-Putty Terminal Program
-----------------------
-
 To monitor activity during flashing and accessing the SAMA5D3 board, the Linux putty terminal application is used for
 serial communication. The putty terminal program is used throughout this documentation to communicate to the
 driver and exercise the various features that are supported by the maXTouch devices.
