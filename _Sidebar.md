@@ -9,3 +9,5 @@
   * [[Loading Touch Driver as a Module]]
   * [[Building the Kernel]]
   * [[Modifying the U-boot-env.txt File]]
+  * [[Programming]]
+
