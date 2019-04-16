@@ -11,4 +11,5 @@
   * [[Modifying the U-boot-env.txt File]]
   * [[Programming]]
 * [[maXTouch Linux Driver]]
-  * [[I2C Driver - atmel_mxt_ts.c]]
+  * [[Object-based Protocol]]
+  * [[Power Up and Reset]]
