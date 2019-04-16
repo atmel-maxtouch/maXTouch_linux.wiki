@@ -5,7 +5,7 @@
   * [[Github Repository -- maXTouch_linux]]
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
-* [[Android]]
+  * [[Configuring the Kernel Options]]
 * [[HID over I2C]]
 * [[USB]]
 * [[FAQ]
