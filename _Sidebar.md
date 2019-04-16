@@ -18,4 +18,9 @@
      * [[Auto Download of Config on Driver Probe]]
    * [[Firmware Upgrade]]
 * [[Debugging the Driver]]
+   * [[Enabling Driver Debug Messages]]
+   * [[Viewing Touch Events (evtest)]]
+   * [[Viewing Touch Events (getevent)]]
+   * [[Debug File System Interface (sysfs)]]
+   * [[The mxt-app Utility]]
 
