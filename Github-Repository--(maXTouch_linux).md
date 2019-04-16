@@ -1,6 +1,3 @@
-Github Repository -- maXTouch_linux
------------------------------------
-
 The information in this document references the maXTouch_linux Github repository. 
 
 Code can be found at the following location:
