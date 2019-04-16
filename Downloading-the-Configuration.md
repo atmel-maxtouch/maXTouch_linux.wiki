@@ -17,6 +17,6 @@ Note that the first line of the .raw file contains the string â€œ**OBP_RAW V1**â
 
 There are several methods to update the configuration of the device:
 
-* Through the _mxt-app_ userspace application
-* Triggered from the _sysfs_ attribute _update_cfg_
+* Through the `mxt-app` userspace application
+* Triggered from the sysfs attribute _update_cfg_
 * Automatically, upon driver probe
