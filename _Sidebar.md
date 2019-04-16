@@ -2,7 +2,7 @@
   * [[SAMA5D3 Xplained Board]]
   * [[SAM Boot Assistance]]
   * [[putty Terminal Program]]
-  * [[Config Update]]
+  * [[Github Repository -- maXTouch_linux]]
   * [[Debug Interface]]
   * [[Firmware Upgrade]]
 * [[Android]]
