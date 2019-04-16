@@ -6,6 +6,6 @@
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
   * [[Configuring the Kernel Options]]
-* [[HID over I2C]]
+  * [[Loading Touch Driver as a Module]]
 * [[USB]]
 * [[FAQ]
