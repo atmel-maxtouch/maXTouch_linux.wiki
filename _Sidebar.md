@@ -3,7 +3,7 @@
   * [[SAM Boot Assistance]]
   * [[putty Terminal Program]]
   * [[Github Repository -- maXTouch_linux]]
-  * [[Debug Interface]]
+* [[Building Source and Setting Up Tools]]
   * [[Firmware Upgrade]]
 * [[Android]]
 * [[HID over I2C]]
