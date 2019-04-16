@@ -2,7 +2,7 @@
   * [[SAMA5D3 Xplained Board]]
   * [[SAM Boot Assistance]]
   * [[putty Terminal Program]]
-  * [[Github Repository -- maXTouch_linux]]
+  * [[Github Repository (maXTouch_linux)]]
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
   * [[Configuring the Kernel Options]]
