@@ -1,1 +1,0 @@
-#1 -- Baud rate settings: 115200, 8bits, parity none, 1 Stop bit, No flow control
