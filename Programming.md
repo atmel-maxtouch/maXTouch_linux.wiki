@@ -14,7 +14,7 @@ To program the SAMA5D3 Xplained board:
 
 Issue the following command from the _linux4sam-poky-sama5d3_xplained_pda4-5.7_ directory:
 
-    sudo ~/projects/tools/samba_3.2.2/samba –x demo_linux_nandflash-usb.qml
+    sudo ~/<user-directory>/samba_3.2.2/samba –x demo_linux_nandflash-usb.qml
 
 The serial terminal will show the status of the NAND Flash while in programming mode.
 
