@@ -1,5 +1,5 @@
 Development Platform
-====================
+--------------------
 
 The platform used for testing and integration is the SAMA5D3 Xplained board. The SOC used on the board is a Cortex A5 ARM MPU. A pre-built demonstration Yocto project provides a basis for touch driver testing and integration.
 
