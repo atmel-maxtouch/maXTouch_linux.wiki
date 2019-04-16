@@ -13,3 +13,4 @@
 * [[maXTouch Linux Driver]]
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
+  * [[Downloading the Configuration]]
