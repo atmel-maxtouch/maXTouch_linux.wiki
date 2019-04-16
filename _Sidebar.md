@@ -1,5 +1,6 @@
 * [[Home]]
   * [[SAMA5D3 Xplained Board]]
+  * [[Programming Tool]]
 * [[Driver Integration]]
   * [[Config Update]]
   * [[Debug Interface]]
