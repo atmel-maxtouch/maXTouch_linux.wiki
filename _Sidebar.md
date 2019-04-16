@@ -1,7 +1,7 @@
 * [[Home]]
   * [[SAMA5D3 Xplained Board]]
   * [[SAM Boot Assistance]]
-* [[Driver Integration]]
+  * [[putty Terminal Program]]
   * [[Config Update]]
   * [[Debug Interface]]
   * [[Firmware Upgrade]]
