@@ -14,5 +14,5 @@
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
   * [[Downloading the Configuration]]
-     * [[Triggering Download with Sysfs]]
+     * [[Triggering Config Download with Sysfs]]
 
