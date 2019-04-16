@@ -11,4 +11,4 @@
   * [[Modifying the U-boot-env.txt File]]
   * [[Programming]]
 * [[maXTouch Linux Driver]]
-  * [[I^2^C Driver - atmel_mxt_ts.c]]
+  * [[I2C Driver - atmel_mxt_ts.c]]
