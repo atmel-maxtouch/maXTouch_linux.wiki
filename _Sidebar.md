@@ -4,7 +4,7 @@
   * [[putty Terminal Program]]
   * [[Github Repository -- maXTouch_linux]]
 * [[Building Source and Setting Up Tools]]
-  * [[Firmware Upgrade]]
+  * [[Device Tree Files]]
 * [[Android]]
 * [[HID over I2C]]
 * [[USB]]
