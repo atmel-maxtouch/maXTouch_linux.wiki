@@ -1,4 +1,4 @@
-## The mxt-app Utility
+## The mxt-app utility
 
 The mxt-app utility allows the user to perform certain operations from the command line and through a menu of select
 options. The source for the mxt-app and information on how to build the application is available at the following
