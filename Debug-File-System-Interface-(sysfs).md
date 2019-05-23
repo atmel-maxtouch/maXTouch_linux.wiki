@@ -13,7 +13,7 @@ the attributes.
 
 When the _sysfs_ attributes are created, they appear as files in the _/sys_ directory. The path is as follows:
 
-    _cd /sys/bus/i2c/drivers/ddddd/b-00xx/_
+    cd /sys/bus/i2c/drivers/ddddd/b-00xx/
 
 where:
 
@@ -25,7 +25,7 @@ where:
 
 For example:
 
-    _cd /sys/bus/i2c/drivers/atmel_mxt_ts/1-004a_
+    cd /sys/bus/i2c/drivers/atmel_mxt_ts/1-004a
 
 The attributes created by the driver are as follows:
 
@@ -43,3 +43,36 @@ from the dmesg (driver message) buffer or the maXTouch device Message Processor 
 • _mem_access_ – Gives access to the I2C address space for mxt-app operation and config loading
 
 • _mxt_debug_msg_ – Enables access to the Message Processor T5 messages from the device
+
+### mem_access
+
+The **_mem_access_** binary attribute provides read and write access to the touch device. 
+It is used for loading the firmware and configuration, as well as, provides access to the device when using the mxt-app application. 
+
+The permissions to this attribute need to be set to 777 to allow data to be buffered between the device and the mxt-app application.
+
+### debug_enable
+
+The **_debug_enable_** attribute allows the user to turn on messages that would directly come from the Message
+Processor T5 object. These messages can be enabled by echoing a “1” to the debug_enable attribute.
+
+    echo “1” > /sys/bus/i2c/drivers/atmel_mxt_ts/1-004a/debug_enable
+    atmel_mxt_ts 1-004a: debug enabled
+    atmel_mxt_ts 1-004a: message: 31 94 90 02 b2 01 00 00 00 00
+    atmel_mxt_ts 1-004a: message: 31 91 91 02 b2 01 00 00 00 00
+    atmel_mxt_ts 1-004a: message: 31 91 92 02 b2 01 00 00 00 00
+    atmel_mxt_ts 1-004a: message: 31 91 93 02 b2 01 00 00 00 00
+
+### Improved Debug Interface
+
+An enhanced debug interface is supported in the driver for message debug output. This consists of the following _sysfs_
+attributes:
+
+    debug_v2_enable
+    debug_notify
+    mxt_debug_msg (binary attribute)
+
+The interface is enabled using debug_v2_enable.
+
+The interface does not use dmesg. Instead, messages can be read from the _mxt_debug_msg_ binary attribute. The
+_debug_notify_ attribute can be polled synchronously to determine if there are more messages.
