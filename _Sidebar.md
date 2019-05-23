@@ -22,5 +22,5 @@
    * [[Viewing Touch Events (evtest)]]
    * [[Viewing Touch Events (getevent)]]
    * [[Debug File System Interface (sysfs)]]
-   * [[The mxt-app Utility]]
+   * [[mxt-app]]
 
