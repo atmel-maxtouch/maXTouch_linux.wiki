@@ -22,3 +22,8 @@ The following is an example of the configuration download messages:
     atmel_mxt_ts 1-004a: Config successfully updated
 
 The configuration will not download if the file and chip configuration CRCs are the same.
+
+Additional Notes:
+
+The **maxtouch.cfg** is a renamed version of a configuration in .raw format.  
+All T objects must be present in the .raw format to work with the _update_cfg_ logic in the driver.
