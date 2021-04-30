@@ -23,3 +23,6 @@ When run without options mxt-app provides a menu from which the user can choose 
 
 Additional commands are available when running the utility on the command line. These are listed below.
 The mxt-app command line features also allow scripts to be created for automated testing.
+
+NOTE:  mxt-app v1.32 and above is required to work with chips enabled with HA protocol.
+This would be driver maXTouch I2C Linux driver v3.2 and above.
