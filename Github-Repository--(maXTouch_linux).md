@@ -22,6 +22,6 @@ created in the repository.
 
 To download a working copy of the repository for testing, use the following command:
 
-`sudo git clone git@github.com:atmel-maxtouch/maXTouch_linux.git`
+`git clone git@github.com:atmel-maxtouch/maXTouch_linux.git`
 
 
