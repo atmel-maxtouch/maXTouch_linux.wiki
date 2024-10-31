@@ -10,6 +10,13 @@ These files are included in the maXTouch_linux kernel repository and are located
 
 The following sections describe the modifications that have been made to these files.
 
+The at91-sama5d3_xplained_pda4.dts is included in the compile when listed in the Makefile.
+
+    dtb-$(CONFIG_SOC_SAMV7) += \
+      <...>
+      at91-sama5d3_xplained_pda4.dtb\
+      <...>
+
 The at91-sama5d3_xplained_dm_pda4.dtsi file has been modified to contain the following lines:
 
     atmel_mxt_ts@4a {
