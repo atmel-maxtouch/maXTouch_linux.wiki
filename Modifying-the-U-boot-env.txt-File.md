@@ -5,7 +5,7 @@ Modifying the U boot env.txt File
 The U-boot environment binary file (**u-boot-env.bin**) contained in the _linux4sam-poky-sam5d3_xplained_pda-5.7/_
 directory holds the address ranges and the sizes of the various install files from the demo project. 
 
-To adjust the starting addresses in the **u-boot-env.bin** file, you will need to create a shell script (called **create-env.sh** below).
+To adjust the starting addresses in the **u-boot-env.bin** file, you will need to create a shell script (called **create_env.sh** below).
 
 Start by downloading the u-boot source code. A tool called **mkenvimage** will be needed to create a new
 **u-boot-env.bin** file with the correct size for the new compiled **zImage**. 
