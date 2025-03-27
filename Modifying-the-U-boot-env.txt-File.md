@@ -48,10 +48,10 @@ Now create the shell script file (**create-env.sh**) with the following content:
     stderr=serial
     EOF
 
-Replace <user-directory> with your home directory.  Set the permissions for the shell script:
+Replace user-directory in the script with your home directory.  Set the permissions for the shell script:
 
-    chmod 777 create-env.sh
+    chmod 777 create_env.sh
 
 Finally run the shell script to create a new **u-boot-env.bin** file for the newly compiled **zImage** in the demo project folder:
 
-    ./create-env.sh
+    ./create_env.sh
