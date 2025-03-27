@@ -6,7 +6,11 @@ SAMA5D3 Board
    sudo apt-get install device-tree-compiler
 
 2. mkenvimage.c needs to be compiled to use with create-env.sh script
-3. 
+3. Install https: git support
+
+   sudo apt-get install git-core
+   sudo apt-get install git-svn
+
 SAMA7D65 Board
 Install u-boot-tools for dtoverlay tools
   sudo apt install u-boot-tools
