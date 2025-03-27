@@ -48,7 +48,7 @@ Now create the shell script file (**create-env.sh**) with the following content:
     stderr=serial
     EOF
 
-Replace _<user-directory>_ with your home directory.  Set the permissions for the shell script:
+Replace <user-directory> with your home directory.  Set the permissions for the shell script:
 
     chmod 777 create-env.sh
 
