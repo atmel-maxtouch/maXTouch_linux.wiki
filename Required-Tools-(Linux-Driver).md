@@ -10,6 +10,7 @@ SAMA5D3 Board
 
    sudo apt-get install git-core
    sudo apt-get install git-svn
+or better to use sudo apt install git -all
 
 SAMA7D65 Board
 Install u-boot-tools for dtoverlay tools
