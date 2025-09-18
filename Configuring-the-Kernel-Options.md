@@ -45,7 +45,7 @@ To run the `menuconfig` option to configure the kernel options, use the followin
 
 The final modification is an entry in the  **Makefile** located in the _drivers/input/touchscreen/_ directory.
 
-The following addition is made to the **Makefile** to add the compiled maXTouch driver to the list of drivers to be built-in the kernel once the kernel loads.  If a module is required, this entry should be commented out in the **Makefile**.
+The following addition is made to the **Makefile** to add the compiled maXTouch driver to the list of drivers to be built during compile time.
 
 `obj-$(CONFIG_TOUCHSCREEN_ATMEL_MXT) += atmel_mxt_ts.o`
 
